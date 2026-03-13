@@ -1,10 +1,10 @@
 import { StatusBar } from 'expo-status-bar';
 import { StyleSheet, Text, View } from 'react-native';
-import News from './components/news';
+import Profile from './components/Profile';
 
 export default function App() {
   return (
-   <News/>
+   <Profile/>
   );
 }
 
